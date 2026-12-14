@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 540" preserveAspectRatio="none">
+  <style>
+    #compact { display: none; }
+    #compact:target { display: inline; }
+    #compact:target ~ #wide { display: none; }
+  </style>
+  <defs>
+    <radialGradient id="housing" cx=".49" cy=".43" r=".67">
+      <stop stop-color="#394d70"/>
+      <stop offset=".74" stop-color="#252f4d"/>
+      <stop offset="1" stop-color="#202945"/>
+    </radialGradient>
+    <linearGradient id="steel-wide" x1="13" y1="248" x2="165" y2="253" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f2f4f7"/>
+      <stop offset="1" stop-color="#c1ccdf"/>
+    </linearGradient>
+    <linearGradient id="steel-compact" x1="310" y1="0" x2="310" y2="133" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#eef1f6"/>
+      <stop offset="1" stop-color="#c1ccdf"/>
+    </linearGradient>
+  </defs>
+  <g id="compact">
+    <path d="M0 109C117 106 192 67 262 36C383-2 515-1 620 33V540H0Z" fill="url(#steel-compact)"/>
+    <path d="M0 138C105 134 174 102 250 65C369 8 505 10 620 58V540H0Z" fill="url(#housing)"/>
+    <path d="M0 121C111 116 183 80 258 47C380 7 514 7 620 44" fill="none" stroke="#92a5c1" stroke-opacity=".85" vector-effect="non-scaling-stroke"/>
+    <path d="M0 142C105 138 176 106 252 69C370 12 505 14 620 62" fill="none" stroke="#788cac" stroke-opacity=".65" vector-effect="non-scaling-stroke"/>
+  </g>
+  <g id="wide">
+    <path d="M176 0H620V540H108C133 497 134 463 106 424C66 370 10 331 13 250C16 163 75 82 176 0Z" fill="url(#steel-wide)"/>
+    <path d="M220 0H620V540H140C168 496 172 460 143 421C97 360 42 326 44 251C47 171 109 84 220 0Z" fill="url(#housing)"/>
+    <path d="M194 0C89 83 28 166 26 250C23 329 79 367 121 423C149 461 147 496 121 540" fill="none" stroke="#92a5c1" stroke-opacity=".85" vector-effect="non-scaling-stroke"/>
+    <path d="M225 0C112 86 51 171 48 251C46 325 100 357 147 419C177 459 172 496 144 540" fill="none" stroke="#788cac" stroke-opacity=".65" vector-effect="non-scaling-stroke"/>
+  </g>
+</svg>
