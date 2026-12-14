@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>Колесо возможностей — ОДК / Молодёжь</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="catalog.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#wheel" aria-label="ОДК · Молодёжь">
+        <span class="brand-logo"><img src="assets/odk-logo.png" width="753" height="294" alt=""></span>
+        <span class="brand-name">МОЛОДЁЖЬ</span>
+      </a>
+      <nav class="nav" aria-label="Разделы">
+        <a href="#wheel">Колесо</a><a href="#tasks">Задания</a><a href="#rating">Рейтинг</a><a href="#rewards">Награды</a>
+      </nav>
+      <div class="header-actions">
+        <a class="header-profile" href="#profile" id="profile-link">
+          <span class="profile-icon" aria-hidden="true"></span>
+          <span id="profile-category">Школьник</span>
+        </a>
+        <a class="balance" href="#rewards" id="balance">120 баллов</a>
+      </div>
+    </div>
+  </header>
+  <main id="main" class="wrap" tabindex="-1"></main>
+  <template id="wheel-rotor">
+    <svg class="wheel-disc" id="wheel-disc" viewBox="0 0 520 520" width="520" height="520" aria-hidden="true">
+      <defs>
+        <linearGradient id="turbofan-metal" x1="0" y1=".35" x2="1" y2=".6">
+          <stop stop-color="#203b60"/><stop offset=".23" stop-color="#48769f"/>
+          <stop offset=".57" stop-color="#9bc5e4"/><stop offset=".8" stop-color="#deeffc"/>
+          <stop offset="1" stop-color="#7394b6"/>
+        </linearGradient>
+        <linearGradient id="turbofan-colored-metal" x1="0" y1=".35" x2="1" y2=".6">
+          <stop class="wheel-metal-edge"/>
+          <stop offset=".23" class="wheel-metal-shadow"/>
+          <stop offset=".57" class="wheel-metal-face"/>
+          <stop offset=".8" class="wheel-metal-reflection"/>
+          <stop offset="1" class="wheel-metal-face"/>
+        </linearGradient>
+        <linearGradient id="turbofan-shadow" x1=".5" y1="0" x2=".5" y2="1">
+          <stop stop-color="#122646" stop-opacity=".04"/><stop offset=".6" stop-color="#193356" stop-opacity=".17"/>
+          <stop offset="1" stop-color="#08152f" stop-opacity=".96"/>
+        </linearGradient>
+        <radialGradient id="turbofan-spinner" cx=".32" cy=".2" r=".8">
+          <stop stop-color="#547aa4"/><stop offset=".5" stop-color="#253f65"/><stop offset="1" stop-color="#0b1930"/>
+        </radialGradient>
+        <path id="turbofan-foil" d="M197 65 A205 205 0 0 1 314 62 Q313 79 302 102 C286 136 290 173 314 205 L267 227 C236 197 207 151 197 65Z"/>
+        <g id="turbofan-blade">
+          <use href="#turbofan-foil" fill="url(#turbofan-metal)" stroke="#091830" stroke-width="2"/>
+          <use href="#turbofan-foil" class="wheel-blade-color" fill="url(#turbofan-colored-metal)"/>
+          <use href="#turbofan-foil" fill="url(#turbofan-shadow)"/>
+          <path d="M199 66 A204 204 0 0 1 313 63 Q312 80 301 102 C285 136 289 173 313 205" stroke="#d7efff" stroke-width="2" fill="none"/>
+          <path d="M200 68 Q207 149 267 212 Q227 151 220 63Z" fill="#152e51" opacity=".39"/>
+        </g>
+      </defs>
+      <use class="wheel-blade" href="#turbofan-blade"/>
+      <use class="wheel-blade" href="#turbofan-blade" transform="rotate(36 260 260)"/>
+      <use class="wheel-blade" href="#turbofan-blade" transform="rotate(72 260 260)"/>
+      <use class="wheel-blade" href="#turbofan-blade" transform="rotate(108 260 260)"/>
+      <use class="wheel-blade" href="#turbofan-blade" transform="rotate(144 260 260)"/>
+      <use class="wheel-blade" href="#turbofan-blade" transform="rotate(180 260 260)"/>
+      <use class="wheel-blade" href="#turbofan-blade" transform="rotate(216 260 260)"/>
+      <use class="wheel-blade" href="#turbofan-blade" transform="rotate(252 260 260)"/>
+      <use class="wheel-blade" href="#turbofan-blade" transform="rotate(288 260 260)"/>
+      <use class="wheel-blade" href="#turbofan-blade" transform="rotate(324 260 260)"/>
+      <circle cx="260" cy="260" r="85" fill="#101e36" stroke="#182d48" stroke-width="4"/>
+      <circle cx="260" cy="260" r="78" fill="#293d5c" stroke="#93abc9" stroke-width="2"/>
+      <circle cx="260" cy="260" r="70" fill="url(#turbofan-spinner)" stroke="#0a1a34" stroke-width="4"/>
+      <path d="M259 260c1-8 12-10 18-3 10 12-4 30-22 26-21-4-31-30-14-48 21-23 62-14 74 17-11-40-59-53-86-23-23 26-8 62 23 67 28 5 51-24 34-44-11-13-30-4-27 8" fill="#f3faff"/>
+    </svg>
+  </template>
+  <footer class="footer"><div class="wrap footer-inner"><span>АО «ОДК» · Молодёжная политика предприятия</span><nav aria-label="О проекте и для куратора"><a href="#about">О проекте</a><a href="#curator">Кабинет куратора</a></nav></div></footer>
+  <noscript><p class="wrap">Включи JavaScript, чтобы открывать задания и вращать колесо.</p></noscript>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="520" viewBox="0 0 520 520">
+  <defs>
+    <linearGradient id="rim" x1=".18" y1=".04" x2=".76" y2=".96">
+      <stop stop-color="#8caad3"/><stop offset=".22" stop-color="#425e8a"/><stop offset=".54" stop-color="#1b2c4c"/><stop offset=".82" stop-color="#394e73"/><stop offset="1" stop-color="#86a4cc"/>
+    </linearGradient>
+    <radialGradient id="interior">
+      <stop stop-color="#375676"/><stop offset=".54" stop-color="#192b47"/><stop offset="1" stop-color="#0d1930"/>
+    </radialGradient>
+  </defs>
+  <circle cx="260" cy="263" r="248" fill="#101f3a" fill-opacity=".38"/>
+  <circle cx="260" cy="260" r="247" fill="#203759" stroke="#9bb7df" stroke-width="1.5"/>
+  <circle cx="260" cy="260" r="240" fill="url(#rim)" stroke="#233f69" stroke-width="1.8"/>
+  <circle cx="260" cy="260" r="222" fill="#0c1930" stroke="#92afd9" stroke-width="1"/>
+  <circle cx="260" cy="260" r="215" fill="url(#interior)" stroke="#48688e" stroke-width="2"/>
+  <circle cx="260" cy="260" r="208" fill="none" stroke="#afe0ff" stroke-opacity=".24"/>
+  <g fill="#c6d9f1">
+    <circle cx="260" cy="29" r="2.45" transform="rotate(0 260 260)" opacity="0.86"/>
+    <circle cx="260" cy="29" r="1.55" transform="rotate(12 260 260)" opacity="0.47"/>
+    <circle cx="260" cy="29" r="1.55" transform="rotate(24 260 260)" opacity="0.47"/>
+    <circle cx="260" cy="29" r="2.45" transform="rotate(36 260 260)" opacity="0.86"/>
+    <circle cx="260" cy="29" r="1.55" transform="rotate(48 260 260)" opacity="0.47"/>
+    <circle cx="260" cy="29" r="1.55" transform="rotate(60 260 260)" opacity="0.47"/>
+    <circle cx="260" cy="29" r="2.45" transform="rotate(72 260 260)" opacity="0.86"/>
+    <circle cx="260" cy="29" r="1.55" transform="rotate(84 260 260)" opacity="0.47"/>
+    <circle cx="260" cy="29" r="1.55" transform="rotate(96 260 260)" opacity="0.47"/>
+    <circle cx="260" cy="29" r="2.45" transform="rotate(108 260 260)" opacity="0.86"/>
+    <circle cx="260" cy="29" r="1.55" transform="rotate(120 260 260)" opacity="0.47"/>
+    <circle cx="260" cy="29" r="1.55" transform="rotate(132 260 260)" opacity="0.47"/>
+    <circle cx="260" cy="29" r="2.45" transform="rotate(144 260 260)" opacity="0.86"/>
+    <circle cx="260" cy="29" r="1.55" transform="rotate(156 260 260)" opacity="0.47"/>
+    <circle cx="260" cy="29" r="1.55" transform="rotate(168 260 260)" opacity="0.47"/>
+    <circle cx="260" cy="29" r="2.45" transform="rotate(180 260 260)" opacity="0.86"/>
+    <circle cx="260" cy="29" r="1.55" transform="rotate(192 260 260)" opacity="0.47"/>
+    <circle cx="260" cy="29" r="1.55" transform="rotate(204 260 260)" opacity="0.47"/>
+    <circle cx="260" cy="29" r="2.45" transform="rotate(216 260 260)" opacity="0.86"/>
+    <circle cx="260" cy="29" r="1.55" transform="rotate(228 260 260)" opacity="0.47"/>
+    <circle cx="260" cy="29" r="1.55" transform="rotate(240 260 260)" opacity="0.47"/>
+    <circle cx="260" cy="29" r="2.45" transform="rotate(252 260 260)" opacity="0.86"/>
+    <circle cx="260" cy="29" r="1.55" transform="rotate(264 260 260)" opacity="0.47"/>
+    <circle cx="260" cy="29" r="1.55" transform="rotate(276 260 260)" opacity="0.47"/>
+    <circle cx="260" cy="29" r="2.45" transform="rotate(288 260 260)" opacity="0.86"/>
+    <circle cx="260" cy="29" r="1.55" transform="rotate(300 260 260)" opacity="0.47"/>
+    <circle cx="260" cy="29" r="1.55" transform="rotate(312 260 260)" opacity="0.47"/>
+    <circle cx="260" cy="29" r="2.45" transform="rotate(324 260 260)" opacity="0.86"/>
+    <circle cx="260" cy="29" r="1.55" transform="rotate(336 260 260)" opacity="0.47"/>
+    <circle cx="260" cy="29" r="1.55" transform="rotate(348 260 260)" opacity="0.47"/>
+  </g>
+</svg>
